@@ -40,6 +40,19 @@ score.
 
 <br>
 
+## Paper
+
+The work in this repository is written up as a preprint, dated
+11 November 2026.
+
+> **A Whole Table Row in One Natural Number: Kernel-Checked Dynamic Programming with a Proved Width Bound**
+
+The compiled PDF is archived in the research index, at
+[`papers/V-lean-kernel.pdf`](https://github.com/Amey-Thakur/SAIR-FOUNDATION-FOR-SCIENCE-AND-AI-RESEARCH/blob/main/papers/V-lean-kernel.pdf). The index carries the preprint identifier
+once it is live, and lists the other four papers from this programme.
+
+---
+
 ## The task
 
 Stage 1 is co-organised by the **Lean FRO** and the **SAIR Foundation**, with
