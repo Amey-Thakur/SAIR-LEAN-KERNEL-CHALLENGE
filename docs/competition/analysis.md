@@ -71,24 +71,26 @@ trusting the sources to look clean.
 
 ## The shape of the problem set
 
-Announced at launch: algebra, number theory, combinatorics, cryptography and
-discrete mathematics. Stage 1 is described by the organisers as the first,
-experimental stage, beginning with fundamental computational problems, with
-later stages covering more.
+Eight problems: Fibonacci, integer partitions, the Mertens function, prime
+counting, the matrix permanent, Rule 110, SHA-256 and the polynomial
+discriminant. Stage 1 is described by the organisers as the first, experimental
+stage, beginning with fundamental computational problems, with later stages
+covering more.
 
-That phrasing is worth taking at face value. The first problems are likely to
-be ones where the naive specification is obviously right and obviously
-expensive, which is exactly the gap the worked example in
-[stage1/](../../stage1/README.md) demonstrates.
+In every one of them the naive specification is obviously right and obviously
+expensive, which is the gap the worked example in
+[stage1/](../../stage1/README.md) demonstrates. The entries are in
+[stage2/](../../stage2/README.md).
 
 ## Dates
 
 | | |
 | :--- | :--- |
-| Registration and team formation open | 26 August 2026 |
+| Registration and team formation opened | 26 August 2026 |
 | Official launch | 15 September 2026 |
-| Submission deadline | 20 November 2026, 23:59 AoE (UTC−12) |
-| Stage 2 begins | December 2026 |
+| Submissions closed | 20 November 2026, 23:59 AoE (UTC−12) |
+| Extended leaderboard published | 6 December 2026 |
+| Stage 2 begins | December 2026, exact date not announced as of 16 December |
 
 Co-organised by the Lean FRO and the SAIR Foundation, with Joachim Breitner,
 Leonardo de Moura, Kim Morrison and Terence Tao. Results and benchmark data are
@@ -98,8 +100,6 @@ released publicly under an open-source licence after evaluation.
 
 | Not done | Why |
 | :--- | :--- |
-| Guessing the submission format | It arrives at launch, and a guess would only have to be undone |
-| Solving a problem | There are no problems yet |
 | Entering the Lean Kernel Arena | Different benchmark, different question. See [checker/](../../checker/README.md) |
 
 **[Back to the documentation](../README.md)** &nbsp;·&nbsp;

@@ -1,20 +1,44 @@
-# Stage 2 — competition submissions
+# The submitted entries
 
-Work for the live [Lean Kernel Challenge](https://competition.sair.foundation/competitions/lean-kernel-challenge)
-(Stage 1, deadline **20 November 2026, 23:59 AoE**). The `stage1/` folder at the
-repository root is the rehearsal built before the problems were published; this
-folder holds entries for the actual problems.
+The entries sent to the [Lean Kernel Challenge](https://competition.sair.foundation/competitions/lean-kernel-challenge),
+Stage 1, which closed on **20 November 2026, 23:59 AoE**. The `stage1/` folder at
+the repository root is the rehearsal built before the problems were published;
+this folder is the second phase of the work, and holds the entries for the
+actual problems. The competition's own Stage 2 has not opened.
+
+## Where the entries finished
+
+Team `LKC01-T00040`, read on 16 December 2026 from the
+[leaderboard](https://competition.sair.foundation/competitions/lean-kernel-challenge/leaderboard). Every entry completes every judged case.
+
+| Problem | Submission | Extended rank | Instructions | x leader | Real-time rank | Instructions | x leader |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| `fib` | 1636 | **50** of 69 | 183,645,035 | 2.9 | 57 of 73 | 41,256,159 | 11.1 |
+| `polydisc` | 1637 | **47** of 58 | 19,495,227,417 | 12.8 | 46 of 56 | 9,584,049,523 | 15.8 |
+| `ca-rule110` | 1613 | **48** of 60 | 678,596,857 | 15.6 | 54 of 66 | 33,037,177 | 11.9 |
+| `sha256` | 700 | **50** of 58 | 330,517,756,346 | 22.8 | 49 of 56 | 151,019,766,381 | 22.8 |
+| `partition` | 1103 | **25** of 43 | 1,425,850,906 | 120 | 53 of 70 | 131,329,635 | 97.0 |
+| `mertens` | 1814 | **45** of 47 | 140,675,800,709 | 2,287 | 51 of 52 | 7,588,028,394 | 5,064 |
+| `permanent` | 701 | **37** of 39 | 909,927,178,163 | 2,488 | 51 of 56 | 208,148,981,704 | 9,709 |
+| `primecount` | 1813 | **43** of 50 | 109,881,779,869 | 4,196 | 51 of 56 | 5,488,803,015 | 3,943 |
+
+The extended board was published on 6 December 2026 and adds larger inputs
+suggested by the community. The real-time board is its last run, on 21 November
+2026, over the inputs used during the competition. The two cover different inputs,
+so a figure from one cannot be compared with a figure from the other. Everything
+below this section was measured against the real-time board.
 
 > [!IMPORTANT]
-> **Submit [`partition/SubmissionPacked.lean`](partition/SubmissionPacked.lean)**
-> for the `partition` problem, renamed to `Submission.lean`.
-> The competition selects **the latest entry by submission time, not the best
-> one**, so nothing slower should be uploaded after it.
+> The `partition` entry is
+> [`partition/SubmissionPacked.lean`](partition/SubmissionPacked.lean), sent as
+> `Submission.lean`. The competition selects **the latest entry by submission
+> time, not the best one**, so nothing slower was uploaded after it.
 
-## What is live, on all eight problems
+## The board on 17 October 2026
 
-Verified against the board published 17 October 2026. The `polydisc` row carries submission 1610, sent that day; its score publishes at the next 08:00 UTC run. Every problem carries
-this repository's best entry; nothing prepared here is unsent.
+A month before the deadline, with entries on all eight problems. Submission 1613
+for `ca-rule110`, 1636 for `fib`, 1637 for `polydisc`, 1813 for `primecount` and
+1814 for `mertens` came later and are in the table above.
 
 | Problem | Live entry | Submission | Rank | Instructions | x to rank 3 |
 |---|---|---:|---:|---:|---:|
@@ -23,7 +47,6 @@ this repository's best entry; nothing prepared here is unsent.
 | `sha256` | `sha256/Submission.lean` | 700 | 30/35 | 151,049,224,266 | **15.0** |
 | `partition` | `partition/SubmissionPacked.lean` | 1103 | 28/43 | 131,414,027 | 90.7 |
 | `ca-rule110` | `ca-rule110/Submission.lean` | 694 | 34/39 | 2,155,396,166 | 652 |
-<!-- resubmitted 17 Oct 2026 as 1613, lane-packed initial row; awaiting the 08:00 UTC publish -->
 | `primecount` | `primecount/Submission.lean` | 697 | 34/34 | 6,614,390,870 | 4,498 |
 | `permanent` | `permanent/Submission.lean` | 701 | 32/35 | 208,166,925,573 | 4,994 |
 | `mertens` | `mertens/Submission.lean` | 699 | 32/32 | 8,450,194,815 | 5,321 |
@@ -168,7 +191,6 @@ counts are known by hand.
 - `partAux k m ≤ 2^(m+k)` is loose: at `n = 36` a field is 73 bits wide for
   values that never exceed 17,977. `partAux k m ≤ 2^m · (k+1)` is provable by
   the same induction and would narrow it by about 1.7x.
-- The other seven problems have no entry yet.
 
 ## What the judge charges for, settled 18 October 2026
 
@@ -204,7 +226,7 @@ at `a_bits + b_bits` and so overstates a division by a nearly equal divisor.
 **So: count operations, not bits.** That is why the lane-packed row worked, and
 it is the rule to apply to the remaining problems.
 
-## The judged outcome, 19 October 2026 — and which proxy was right
+## The judged outcome, 19 October 2026, and which proxy was right
 
 `ca-rule110` landed, and it is the calibration this challenge lacked.
 
@@ -213,9 +235,9 @@ it is the rule to apply to the remaining problems.
 | `ca-rule110` | 2,156,390,889 | **33,058,261** | **65.2x** | 662.5x to **10.2x** | 34/39 to **31/41** |
 | `polydisc` | 10,322,617,420 | 10,144,444,286 | 1.02x | 9.2x to 9.1x | 32/33 to **28/34** |
 
-`fib` was submitted after the 00:00Z cutoff and lands tomorrow. At its measured
-2.22x kernel ratio it would reach about 43,352,533, which is **6.1x** from rank
-3 and would make it the closest of all eight problems to a podium.
+`fib` was submitted after the 00:00Z cutoff. Its measured 2.22x kernel ratio
+predicted about 43,352,533, which is **6.1x** from rank 3. The last real-time
+board scored it at 41,256,159, within 5% of that prediction.
 
 **Which predictor called the 65.2x.** All three were available before
 submitting, and they disagreed by a factor of six:

@@ -72,12 +72,12 @@ It refuses `sorry` and `native_decide` in the sources, and, given the build
 output, refuses any axiom beyond `propext`, `Classical.choice` and
 `Quot.sound`. CI runs both halves on every push.
 
-## What is not here yet
+## What is not here
 
-The problems. They are announced at the launch on **15 September 2026**, along
-with the official repository, the playground and the submission format. What is
-here is the skeleton they drop into, so that the first day is spent on the
-mathematics rather than on the scaffolding.
+The problems. They were announced at the launch on **15 September 2026**, after
+this folder was written. What is here is the skeleton they dropped into, so that
+the first day could be spent on the mathematics rather than on the scaffolding.
+The entries for all eight are in [stage2/](../stage2/README.md).
 
 **[Back to the repository](../README.md)** &nbsp;·&nbsp;
 **[Read the documentation](../docs/README.md)**

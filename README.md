@@ -17,7 +17,8 @@ score.
 <br>
 
 [Documentation](docs/README.md) &nbsp;·&nbsp;
-[Stage 1](stage1/README.md) &nbsp;·&nbsp;
+[The entries](stage2/README.md) &nbsp;·&nbsp;
+[The result](#the-result) &nbsp;·&nbsp;
 [Competition](https://competition.sair.foundation/competitions/lean-kernel-challenge/overview) &nbsp;·&nbsp;
 [Discussions](https://github.com/Amey-Thakur/SAIR-LEAN-KERNEL-CHALLENGE/discussions)
 
@@ -65,9 +66,9 @@ Joachim Breitner, Leonardo de Moura, Kim Morrison and Terence Tao.
 
 The judge checks the correctness proof first. Then it measures the work a
 **pinned Lean kernel** performs while replaying the whole verified artifact and
-the checks generated for judge-selected inputs. Problems span algebra, number
-theory, combinatorics, cryptography and discrete mathematics, and are announced
-at launch.
+the checks generated for judge-selected inputs. Eight problems were published at
+the launch: Fibonacci, integer partitions, the Mertens function, prime counting,
+the matrix permanent, Rule 110, SHA-256 and the polynomial discriminant.
 
 > [!IMPORTANT]
 > This is not about making code run fast. The compiler is not involved in
@@ -88,17 +89,57 @@ at launch.
 
 <br>
 
+## The result
+
+Entries on all eight problems, each proved correct and each completing every
+judged case. Team `LKC01-T00040`, read on 16 December 2026 from the
+[leaderboard](https://competition.sair.foundation/competitions/lean-kernel-challenge/leaderboard). Lower is better.
+
+| Problem | Rank | Total instructions | Times the leader | Rank at the deadline |
+| :--- | :--- | ---: | ---: | :--- |
+| `fib` | **50** of 69 | 183,645,035 | 2.9 | 57 of 73 |
+| `polydisc` | **47** of 58 | 19,495,227,417 | 12.8 | 46 of 56 |
+| `ca-rule110` | **48** of 60 | 678,596,857 | 15.6 | 54 of 66 |
+| `sha256` | **50** of 58 | 330,517,756,346 | 22.8 | 49 of 56 |
+| `partition` | **25** of 43 | 1,425,850,906 | 120 | 53 of 70 |
+| `mertens` | **45** of 47 | 140,675,800,709 | 2,287 | 51 of 52 |
+| `permanent` | **37** of 39 | 909,927,178,163 | 2,488 | 51 of 56 |
+| `primecount` | **43** of 50 | 109,881,779,869 | 4,196 | 51 of 56 |
+
+The first three figures are the extended leaderboard of 6 December 2026, which
+adds larger inputs suggested by the community. The last column is the real-time
+leaderboard of 21 November 2026, the last one run on the original inputs.
+
+`partition` holds the best standing. `fib` is the closest to its leader, and the
+gap narrows as the input grows: the same file stood at 11.1 times the leader on
+the smaller inputs. The last three rows are thousands of times behind, and a gap
+of that size is a different algorithm rather than tuning.
+
+> [!NOTE]
+> The competition page still marks Stage 1 as under evaluation, so these are the
+> published standings to date and not a closing result.
+
+<br>
+
 ## What is here
 
-The official repository, playground, problem set and submission system arrive
-at launch. Until then this holds the parts that do not depend on them.
+The specifications, the problem packages and the local evaluator are in the
+[official repository](https://github.com/SAIRcompetition/lean-kernel-challenge).
+This one holds the entries, and the measurements behind them.
 
 | Path | What it holds |
 | :--- | :--- |
-| **[stage1/](stage1/README.md)** | The shape a submission takes: specification, implementation, agreement proof and the kernel-cost demonstrations, as a buildable Lake package |
+| **[stage2/](stage2/README.md)** | The submitted entries for all eight problems, with the notes, models and measurements for each |
+| **[stage1/](stage1/README.md)** | The rehearsal, built before the problems were published: specification, implementation, agreement proof and the kernel-cost demonstrations, as a buildable Lake package |
 | **[tools/audit.py](tools/audit.py)** | The two disqualifying checks: no unproved goal, and no goal discharged outside the kernel |
 | **[docs/](docs/README.md)** | What the kernel does when it reduces, and where the cost goes |
+| **[paper-data/](paper-data/README.md)** | The measurements behind every figure in the paper |
 | **[checker/](checker/README.md)** | An independent proof checker for Lean 4. **Not a Stage 1 entry**, see below |
+
+> [!NOTE]
+> The two folder names are this repository's own phases, not the competition's
+> stages. Everything in `stage2/` was entered in the competition's Stage 1. The
+> competition's Stage 2 has not opened.
 
 <br>
 
@@ -129,8 +170,9 @@ cd stage1 && lake build          # needs elan; the toolchain is pinned
 python tools/audit.py stage1     # needs nothing
 ```
 
-The Lean sources are deliberately small: they are the submission skeleton with
-one worked example, not a solution to a problem nobody has seen yet.
+These sources are deliberately small: the submission skeleton with one worked
+example. The judged entries are in [stage2/](stage2/README.md), and they build
+inside the official problem packages.
 
 <br>
 
@@ -165,13 +207,15 @@ That is worth having even though it scores nothing here.
 
 | | |
 | :--- | :--- |
-| Registration and team formation open | 26 August 2026 |
+| Registration and team formation opened | 26 August 2026 |
 | Official launch, problems announced | 15 September 2026 |
-| Submission deadline | 20 November 2026, 23:59 AoE |
-| Stage 2 begins | December 2026 |
+| Submissions closed | 20 November 2026, 23:59 AoE |
+| Extended leaderboard published | 6 December 2026 |
+| Status of Stage 1 | Evaluating, 374 participants |
+| Stage 2 begins | December 2026, exact date not announced as of 16 December |
 
-Stage 1 is experimental, participants carry their own compute costs, and each
-person or organisation may join only one team.
+Stage 1 was experimental, participants carried their own compute costs, and each
+person or organisation could join only one team.
 
 <br>
 
@@ -190,7 +234,8 @@ person or organisation may join only one team.
 
 **[SAIR Foundation competitions index](https://github.com/Amey-Thakur/SAIR-FOUNDATION-FOR-SCIENCE-AND-AI-RESEARCH)**
 
-Every SAIR challenge, what each asks, and where the work lives.
+Every SAIR challenge, what each one asks, the dates that govern it, and where
+the work lives.
 
 <br>
 

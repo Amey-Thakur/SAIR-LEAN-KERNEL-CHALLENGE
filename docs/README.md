@@ -18,6 +18,9 @@
 | :--- | :--- |
 | [competition/analysis.md](competition/analysis.md) | What is submitted, what the judge measures, and what disqualifies an artifact |
 
+The entries themselves, and where each one finished, are in
+[stage2/](../stage2/README.md).
+
 ## 2. The kernel
 
 | Document | Question it answers |

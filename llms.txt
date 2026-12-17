@@ -1,8 +1,9 @@
 # Lean Kernel Challenge
 
-> Lean Kernel Challenge. Independent Lean 4 proof checker: NDJSON export
-> reader, type checker and arena harness for the SAIR Foundation
-> competition.
+> Lean Kernel Challenge. Implementations that are cheap for the Lean 4
+> kernel to reduce, with machine-checked agreement proofs, for all eight
+> problems of the SAIR Foundation competition, and an independent proof
+> checker.
 
 Author: Amey Thakur, ORCID 0000-0001-5644-1575
 Licence: CC BY 4.0, attribution required
@@ -10,9 +11,25 @@ Repository created: 29 August 2026
 
 ## What is in this repository
 
-- docs, 8 files
-- src, 12 files
-- tests, 12 files
+- checker, 31 files
+- docs, 4 files
+- paper-data, 6 files
+- stage1, 8 files
+- stage2, 86 files
+- tools, 1 file
+
+## Result
+
+- Stage 1 closed 20 November 2026, evaluation still marked as ongoing
+- Team LKC01-T00040, extended leaderboard of 6 December 2026:
+  fib rank 50 of 69
+  polydisc rank 47 of 58
+  ca-rule110 rank 48 of 60
+  sha256 rank 50 of 58
+  partition rank 25 of 43
+  mertens rank 45 of 47
+  permanent rank 37 of 39
+  primecount rank 43 of 50
 
 ## Subject terms
 
